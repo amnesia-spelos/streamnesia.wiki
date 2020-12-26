@@ -4,5 +4,5 @@ _Here, you can find more information about Streamnesia, as well as developer tut
 
 ## Table of contents
 
-- ### Installing & Updating Streamnesia
+- ### [Installing & Updating Streamnesia](https://github.com/petrspelos/Streamnesia/wiki/setup)
 - ### [Creating Streamnesia payloads](https://github.com/petrspelos/Streamnesia/wiki/payloads)
