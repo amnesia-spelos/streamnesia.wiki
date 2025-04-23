@@ -16,3 +16,10 @@ SetMessageExact("StreamnesiaLiteral", "My death message literal");
 // When the first parameter of SetMessageExact is exactly "StreamnesiaLiteral",
 // the string provided as a second parameter will be used as is (no extra_english lookup)
 ```
+
+- `void CreateEntityAtFirstArea(string &in asEntityName, string &in asEntityFile, bool abFullGameSave)`
+
+```cpp
+// creates a barrel named MyBarrel at the first available area in the current map
+CreateEntityAtFirstArea("MyBarrel", "barrel01.ent", true);
+```
