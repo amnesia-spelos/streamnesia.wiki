@@ -5,5 +5,6 @@ _Here, you can find more information about Streamnesia, as well as developer tut
 ## Table of contents
 
 - ### [Installing & Updating Streamnesia](https://github.com/amnesia-spelos/streamnesia/wiki/setup)
+- ### [Using Streamnesia](https://github.com/amnesia-spelos/streamnesia/wiki/usage)
 - ### [Creating Streamnesia payloads](https://github.com/amnesia-spelos/streamnesia/wiki/payloads)
     - ### [Streamnesia-specific script functions](https://github.com/amnesia-spelos/streamnesia/wiki/payload-api)
