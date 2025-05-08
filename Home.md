@@ -8,3 +8,4 @@ _Here, you can find more information about Streamnesia, as well as developer tut
 - ### [Using Streamnesia](https://github.com/amnesia-spelos/streamnesia/wiki/usage)
 - ### [Creating Streamnesia payloads](https://github.com/amnesia-spelos/streamnesia/wiki/payloads)
     - ### [Streamnesia-specific script functions](https://github.com/amnesia-spelos/streamnesia/wiki/payload-api)
+- ### [Twitch Poll Features](https://github.com/amnesia-spelos/streamnesia/wiki/twitch-features)
