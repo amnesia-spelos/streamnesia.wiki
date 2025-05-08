@@ -35,6 +35,8 @@
 > [!IMPORTANT]
 > Installing Streamnesia requires administrator privileges
 
-## Video Guide
+---
 
-### It is currently recommended you follow the [Installation and Usage tutorial video](https://www.youtube.com/watch?v=RFyVM2vjVDo)
+# Using Streamnesia
+
+When you're done installing Streamnesia, see the [usage guide](https://github.com/amnesia-spelos/streamnesia/wiki/usage) for usage instructions.
